@@ -1,0 +1,18 @@
+export const ROUTES = {
+  HOME: "/",
+  REGISTER: "/register",
+  LOGIN: "/login",
+  SEARCH: "/search",
+  DETAIL_PRODUCT: "/detail/:id",
+  ADMIN: "/admin",
+  ADMIN_PRODUCTS: "/admin/products",
+  ADMIN_ADD_PRODUCT: "/admin/add",
+  ADMIN_HISTORY_PRODUCT: "/admin/history",
+  ADMIN_EDIT_PRODUCT: "/admin/edit/:id",
+  USER_CART: "/cart",
+  USER_PROFILE: "/profile",
+  USER_PERSONAL: "/profile/personal",
+  USER_ORDER: "/profile/user_order",
+  USER_Preview_Buy: "/preview",
+  USER_EDIT_INFORMATION: "/user/profile",
+};

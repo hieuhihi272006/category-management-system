@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+input {
+  outline: none;
+}
+dialog {
+  margin: auto;
+}
